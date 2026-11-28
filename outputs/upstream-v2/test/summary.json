@@ -1,0 +1,17 @@
+{
+  "freeze_sha256": "1c9ed9b47e7cba69d90524df0813ae4b04b33bcbec42d8b637b6a2d1b83921b8",
+  "test_minutes": 1215,
+  "test_days": 6,
+  "improved_models": 9,
+  "tested_models": 9,
+  "day_equal_improved_models": 9,
+  "hashes": {
+    "band_gain.csv": "f1ec1464d9d37031aec386267ff6a3b57a2002690083a1f03b11f6e5c70c4918",
+    "daily_gain.csv": "feb5d3596f194e1bd0cb65c19205cb7f0bc76721d5e2b120a4c2c71bee2e365a",
+    "leakage_audit.json": "6329217545e6330791693ee1be1726bfd4b51d21154ade1d2fa73fdb23521cca",
+    "legacy_test_scores.csv": "afe8258ea1bcce47618ac9259252c6c3e33e1d7f98b60d641dcfb05fe21ef46d",
+    "main_scores.csv": "ffda48436ae9314bad925a49d063eef7fbbcf06f3ef0ca5ef775a64d3c8b4efc",
+    "per_seed_scores.csv": "10f44162d35363d4ed99fb800b33e01df33d273652ad14163bbb1210572312aa",
+    "predictions.csv": "8949cee350362006eddbb444dc611e705fff74606b753507738e25a1f7cf6bca"
+  }
+}

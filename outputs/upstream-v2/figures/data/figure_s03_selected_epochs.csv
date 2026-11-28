@@ -1,0 +1,5 @@
+model,fold,seed,epochs
+G4,C,42,1
+G5,C,42,24
+G6,C,42,4
+G7,C,42,7

@@ -1,0 +1,23 @@
+{
+  "train": {
+    "candidate": 3278,
+    "missing": 0,
+    "infinite": 0,
+    "negative": 147,
+    "valid": 3131
+  },
+  "validation": {
+    "candidate": 383,
+    "missing": 0,
+    "infinite": 0,
+    "negative": 27,
+    "valid": 356
+  },
+  "test": {
+    "candidate": 1224,
+    "missing": 0,
+    "infinite": 0,
+    "negative": 9,
+    "valid": 1215
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "fit_split": "train",
+  "fit_minutes": 3131,
+  "scored_candidates": [
+    {
+      "kb": 0.002,
+      "mae_kw": 172.2974116232694
+    },
+    {
+      "kb": 0.004,
+      "mae_kw": 172.2964711228179
+    },
+    {
+      "kb": 0.006,
+      "mae_kw": 172.30042286036678
+    },
+    {
+      "kb": 0.008,
+      "mae_kw": 172.30726237583062
+    },
+    {
+      "kb": 0.01,
+      "mae_kw": 172.31896789185413
+    },
+    {
+      "kb": 0.012,
+      "mae_kw": 172.33460680798999
+    },
+    {
+      "kb": 0.016,
+      "mae_kw": 172.3736745528581
+    }
+  ],
+  "selected_kb": 0.004,
+  "selected_train_mae_kw": 172.2964711228179,
+  "minutes": {
+    "train": 3131,
+    "validation": 356,
+    "test": 1215
+  },
+  "turbine_order": [
+    "SMV6",
+    "SMV5"
+  ],
+  "test_targets_loaded": false,
+  "files_sha256": {
+    "kb_candidates.csv": "a2a5582083974a7f8e3f8a6740e572b391e84f143e338a6e6abdd1d5b4ca3592",
+    "baseline.csv": "959bf398c0630e890da68ed945a594a154cbca2af105c2d7a620cd9874e71094",
+    "floris_calibrated.yaml": "848bd6ed1f1dde88dd1fc169627c556dd9820b937eb0b741167f69204c0f80b4"
+  }
+}

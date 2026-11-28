@@ -1,0 +1,23 @@
+{
+  "based_on_freeze_sha256": "498e33d19103de4651f57604f132e59a60d426dcfcddecaeb44e87425f8ff94a",
+  "architecture": [
+    3,
+    128,
+    128,
+    1
+  ],
+  "parameters": 17153,
+  "standardization_mean": [
+    8.872769402746725,
+    9.613785798757219,
+    1.4616812373334958
+  ],
+  "standardization_scale": [
+    2.228027487718595,
+    13.726487721377973,
+    6.4078603779920575
+  ],
+  "training_minutes": 3131,
+  "validation_minutes": 356,
+  "validation_used_for_early_stopping": true
+}

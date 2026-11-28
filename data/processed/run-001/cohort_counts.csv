@@ -1,0 +1,4 @@
+split,stable_control,eligible_input,operating_domain,candidate,window,paired,window_dates,accepted,accepted_dates,label_missing,label_infinite,label_negative
+train,39908,26016,4330,3958,3278,81072,20,3131,20,0,0,147
+validation,12344,12261,472,461,383,21600,5,356,5,0,0,27
+test,16308,14870,1477,1477,1224,31989,6,1215,6,0,0,9

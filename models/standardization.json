@@ -1,0 +1,21 @@
+{
+  "fit_split": "train",
+  "fit_minutes": 3131,
+  "features": [
+    "wind_speed_ms",
+    "relative_wind_deg",
+    "yaw_offset_deg"
+  ],
+  "mean": [
+    8.872769402746725,
+    9.613785798757219,
+    1.4616812373334958
+  ],
+  "scale": [
+    2.228027487718595,
+    13.726487721377973,
+    6.4078603779920575
+  ],
+  "ddof": 0,
+  "output_scale_kw": 2050.0
+}

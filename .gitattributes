@@ -1,0 +1,6 @@
+# The experimental manifests hash raw bytes, including line endings.
+* -text
+*.pt binary
+*.joblib binary
+*.pdf binary
+*.png binary

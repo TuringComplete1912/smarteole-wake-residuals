@@ -1,0 +1,220 @@
+{
+  "mode": "full",
+  "device": "cpu",
+  "torch_cpu_threads": 1,
+  "model_groups": 10,
+  "model_seed_series": 20,
+  "models_saved": 19,
+  "neural_checkpoints": 15,
+  "same_shuffle_per_seed": true,
+  "test_prediction_rows": 24300,
+  "test_targets_loaded": false,
+  "models": [
+    {
+      "model": "F",
+      "seed": 0,
+      "seconds": 0.0005,
+      "parameters": null,
+      "best_epoch": null,
+      "epochs_run": 0,
+      "checkpoint_reload_exact": false
+    },
+    {
+      "model": "D1",
+      "seed": 0,
+      "seconds": 0.0146,
+      "parameters": null,
+      "best_epoch": null,
+      "epochs_run": 0,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "R1",
+      "seed": 0,
+      "seconds": 0.0028,
+      "parameters": null,
+      "best_epoch": null,
+      "epochs_run": 0,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "D2",
+      "seed": 0,
+      "seconds": 0.2137,
+      "parameters": null,
+      "best_epoch": null,
+      "epochs_run": 0,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "R2",
+      "seed": 0,
+      "seconds": 0.1977,
+      "parameters": null,
+      "best_epoch": null,
+      "epochs_run": 0,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "D3",
+      "seed": 17,
+      "seconds": 0.3956,
+      "parameters": 2017,
+      "best_epoch": 29,
+      "epochs_run": 44,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "D3",
+      "seed": 42,
+      "seconds": 0.3249,
+      "parameters": 2017,
+      "best_epoch": 21,
+      "epochs_run": 36,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "D3",
+      "seed": 2026,
+      "seconds": 0.2626,
+      "parameters": 2017,
+      "best_epoch": 14,
+      "epochs_run": 29,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "R3",
+      "seed": 17,
+      "seconds": 0.1994,
+      "parameters": 2017,
+      "best_epoch": 7,
+      "epochs_run": 22,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "R3",
+      "seed": 42,
+      "seconds": 0.2001,
+      "parameters": 2017,
+      "best_epoch": 8,
+      "epochs_run": 23,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "R3",
+      "seed": 2026,
+      "seconds": 0.2256,
+      "parameters": 2017,
+      "best_epoch": 9,
+      "epochs_run": 24,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "H1",
+      "seed": 17,
+      "seconds": 0.2452,
+      "parameters": 2001,
+      "best_epoch": 5,
+      "epochs_run": 20,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "H1",
+      "seed": 42,
+      "seconds": 0.2029,
+      "parameters": 2001,
+      "best_epoch": 2,
+      "epochs_run": 17,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "H1",
+      "seed": 2026,
+      "seconds": 0.2283,
+      "parameters": 2001,
+      "best_epoch": 6,
+      "epochs_run": 21,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "H2",
+      "seed": 17,
+      "seconds": 0.8795,
+      "parameters": 1985,
+      "best_epoch": 64,
+      "epochs_run": 79,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "H2",
+      "seed": 42,
+      "seconds": 0.7639,
+      "parameters": 1985,
+      "best_epoch": 53,
+      "epochs_run": 68,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "H2",
+      "seed": 2026,
+      "seconds": 0.4917,
+      "parameters": 1985,
+      "best_epoch": 28,
+      "epochs_run": 43,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "H3",
+      "seed": 17,
+      "seconds": 1.0228,
+      "parameters": 1993,
+      "best_epoch": 13,
+      "epochs_run": 28,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "H3",
+      "seed": 42,
+      "seconds": 0.7301,
+      "parameters": 1993,
+      "best_epoch": 5,
+      "epochs_run": 20,
+      "checkpoint_reload_exact": true
+    },
+    {
+      "model": "H3",
+      "seed": 2026,
+      "seconds": 0.7803,
+      "parameters": 1993,
+      "best_epoch": 2,
+      "epochs_run": 17,
+      "checkpoint_reload_exact": true
+    }
+  ],
+  "files_sha256": {
+    "learning_curves.csv": "b0950a1c2a030357829e042d869031cb6111daee9f59177442f6023a64a1acef",
+    "model_runs.csv": "c12da60133a655f382261fa7be2b23473ced7c57a129a8e6a2ad54aabbbd1128",
+    "models/D1_0.joblib": "895c828bb8470480d1881091db143d1cf001e51ab9d53069a1f0203715d4c34d",
+    "models/D2_0.joblib": "a6d1f00eb5efb34c9ae1ac5d2a82a23d69e2c2297e16ee235446d8a5441b2a91",
+    "models/D3_17.pt": "7792ecee11f0b1d54428a2c6d20f1c783a367399de2e1c20eda4a7df094b442f",
+    "models/D3_2026.pt": "8056b8c8d639373243c3ddb781ae69c8484d35ec16dfee0b34ef5c04801467db",
+    "models/D3_42.pt": "dca5665f3a593572f1eae5042456d829096ff297542a9e98a6c0089305cec46c",
+    "models/H1_17.pt": "89ea3c4ddb28adcbc6c2fc3ee2e79a1b607936221ea8d2952bd522602cc8281f",
+    "models/H1_2026.pt": "8e7aa2302f562867ebddb2129b245ac835c994e5a4a8f9f5c31daeb2d1dd2d87",
+    "models/H1_42.pt": "ed8ffc77de823133c456b701fc6da8ecd54265aacaec79fee86f5ab90dfe72c8",
+    "models/H2_17.pt": "362b7253fce7f7487797a65f62ad62b0c9502e1061378b4b6446a768e47a6629",
+    "models/H2_2026.pt": "77c1f573ae17a9993ab5391b9ad77a5219a27b8eb8d6220afd9cf3601dd6c1f2",
+    "models/H2_42.pt": "f573f2df593aa7bb00804961c8d0c22ac190d358a60763603c4f0ac2477b5364",
+    "models/H3_17.pt": "df5882ab6a7028705eda42ed3e41ce73f64487e9fe3e6eb65cbb140161ba13f2",
+    "models/H3_2026.pt": "2ca5069170a6395e237bf772fba8b0c13ae62791282dfee1e5fb83beaf1f3e49",
+    "models/H3_42.pt": "fee362b4e1c13b986eb11329811d4024126a9792446d9250a882ed8fc0a872f9",
+    "models/R1_0.joblib": "9d48e5508477804f48f4531ac496247aa441d81e301a8e9c8b06ef8f08825124",
+    "models/R2_0.joblib": "c8cd116ef10e5c75ea7ba7e8074714150c7d9bfdd640652c759ebb7ee2efcddd",
+    "models/R3_17.pt": "37708d0b38eeadfe2df14d26bfa956bba6f2efd605bec35e719183c247de9015",
+    "models/R3_2026.pt": "e749d2844838029c7c6ec8a95ce8e8bd52a9079ac4b3e62f3641537bf9472e0f",
+    "models/R3_42.pt": "e93a7d2306b80e93be748e7a4d66b7f4cd8f867af838b9ca6885e64ea14234b7",
+    "standardization.json": "234519350f18c8ae355d414599a2adebb6c04e0d7bfd418ef9d1493f2fa6a529",
+    "test_predictions.csv": "a4a87d0778e9ce291b29040898b537aefbc283ed1f0c359e83c7773cec9bbbb0",
+    "train_validation_metrics.csv": "ab5b9369c4f0330b4b39370f750aa88835f95c6e1c636f3ce8af86507da83de5"
+  }
+}

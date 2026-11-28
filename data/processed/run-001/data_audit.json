@@ -1,0 +1,99 @@
+{
+  "raw_dataset": {
+    "bytes": 150226596,
+    "md5": "ffecd4b8cfe3ef3c744a5e0ff4a981c2",
+    "sha256": "c3c309b198c815b14f160b502a5f1d0d6b74a5414852ff737f6f7e13834eed9a"
+  },
+  "pairing": {
+    "scada_rows": 134661,
+    "control_rows": 134661,
+    "paired_rows": 134661,
+    "scada_unmatched": 0,
+    "control_unmatched": 0,
+    "first_timestamp": "2020-02-17 16:30:00",
+    "last_timestamp": "2020-05-24 23:59:00",
+    "paired_days": 96,
+    "continuity_gaps": 23
+  },
+  "published_time": "naive timestamp retained as supplied; date split is not timezone-shifted",
+  "splits": [
+    {
+      "split": "train",
+      "stable_control": 39908,
+      "eligible_input": 26016,
+      "operating_domain": 4330,
+      "candidate": 3958,
+      "window": 3278,
+      "paired": 81072,
+      "window_dates": 20,
+      "accepted": 3131,
+      "accepted_dates": 20,
+      "label_missing": 0,
+      "label_infinite": 0,
+      "label_negative": 147
+    },
+    {
+      "split": "validation",
+      "stable_control": 12344,
+      "eligible_input": 12261,
+      "operating_domain": 472,
+      "candidate": 461,
+      "window": 383,
+      "paired": 21600,
+      "window_dates": 5,
+      "accepted": 356,
+      "accepted_dates": 5,
+      "label_missing": 0,
+      "label_infinite": 0,
+      "label_negative": 27
+    },
+    {
+      "split": "test",
+      "stable_control": 16308,
+      "eligible_input": 14870,
+      "operating_domain": 1477,
+      "candidate": 1477,
+      "window": 1224,
+      "paired": 31989,
+      "window_dates": 6,
+      "accepted": 1215,
+      "accepted_dates": 6,
+      "label_missing": 0,
+      "label_infinite": 0,
+      "label_negative": 9
+    }
+  ],
+  "test_candidate_angle_bands": [
+    290,
+    355,
+    579
+  ],
+  "test_reference_invalid_or_nonpositive": 0,
+  "training_ti": {
+    "accepted_training_minutes": 3131,
+    "finite_ti_minutes": 3131,
+    "median": 0.102222222222222,
+    "rounded_to_6_decimals": 0.102222
+  },
+  "test_numeric_labels_exported": false,
+  "processed_path": "data/processed/run-001",
+  "files_sha256": {
+    "cohort_counts.csv": "0fa39f1bedafa72b5cdcca6665603a19a3c4586196f6147bc974ec1ac929640b",
+    "coordinates.csv": "04740a90e1de4ab3fd2dd9ff485b99afa4c346328794c201e7ecf08e762a36bb",
+    "date_coverage.csv": "aa21db40d9b81c896d07011c4b6341af68a63edf157464872ef69fc947dc053c",
+    "label_eligibility.json": "6ab2fe8324bf7249966ac33dd94e63ac4b2b8e00254da0ffd9bdbf1c4dfe502e",
+    "minutes.csv": "a1a73b58b88c3b6bdbb0bc932dc7622b70a5f16093e641163c1e7c1d27b7850f",
+    "power_curve.csv": "2d097a0b84669113224b884289b7804576726393f2ad5ca80adf6aaa0f4d8280",
+    "reference_power.csv": "71a90aad6b52adc3963f4e850c1915a4d7d4de70e5efe76ddfbaa8f6c3a52d41",
+    "test.csv": "53996ef3f468dcece6699b24340400d7e8dc8b6924406860648431d2878cff39",
+    "test_band_coverage.csv": "c264e44f10f75cc9ac56fe0022fc7cc3ea212beeadaac33edee4a63711bb5a3c",
+    "train.csv": "1c0d909edc53c18a3efbb43fbb51e47be45953b3cc6365eeda49c13defdf5a93",
+    "train_labels.csv": "3dae31b4372440c3ab6f6b3d9c4949b445ccb75e72587669ea8728bee6d4ca17",
+    "valid_test.csv": "1d9706623b185f9cbd27f02e0001d44f644c8eeea284cf7bcce27112c6b52cf7",
+    "valid_train.csv": "fe39bf387d426ae6d9304f4bc5765679286c48d4b4b66b1e634871733757ab4d",
+    "valid_validation.csv": "9d0570c6995dc613322c9cbf6471891e9a0f1b847ecc0fdf7e03b23864185fb0",
+    "validation.csv": "86a30ac9b30f3d5e2be231df330ccbcf81370ab022da69981e7ac3b599932881",
+    "validation_labels.csv": "875d6dc22e1f7fd5d28aae31942112197c1514bcd04750a44a115d2c37546b61",
+    "window_candidates.csv": "25c9296a01cb683dbc451ad42cb760d1b3d01d5a0139b9f6b796fecc7327cc21"
+  }
+}

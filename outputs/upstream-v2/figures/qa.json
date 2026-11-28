@@ -1,0 +1,137 @@
+{
+  "frozen_sha256": "1c9ed9b47e7cba69d90524df0813ae4b04b33bcbec42d8b637b6a2d1b83921b8",
+  "figure_count": 9,
+  "score_mae_max_difference_kw": 2.842170943040401e-14,
+  "test_minutes": 1215,
+  "test_days": 6,
+  "series_per_test_key": 18,
+  "power_map_bins_displayed": 9,
+  "power_map_minutes_displayed": 271,
+  "independently_checked_bin": {
+    "speed_left_ms": 8.0,
+    "direction_left_deg": 221.0,
+    "minutes": 54,
+    "observed_mean_kw": 911.863462962963,
+    "observed_relative": 0.9162227063796766
+  },
+  "data_tables_identical_in_clean_replay": 16,
+  "figures": {
+    "figure_01_layout": {
+      "width_mm": 180.0,
+      "pixels": [
+        4251,
+        2149
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_font_rows": 2,
+      "pixel_identical_in_clean_replay": true
+    },
+    "figure_02_diagnosis": {
+      "width_mm": 180.0,
+      "pixels": [
+        4251,
+        2220
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_font_rows": 2,
+      "pixel_identical_in_clean_replay": true
+    },
+    "figure_03_holdout": {
+      "width_mm": 180.0,
+      "pixels": [
+        4251,
+        2763
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_font_rows": 2,
+      "pixel_identical_in_clean_replay": true
+    },
+    "figure_04_stability": {
+      "width_mm": 180.0,
+      "pixels": [
+        4251,
+        2220
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_font_rows": 2,
+      "pixel_identical_in_clean_replay": true
+    },
+    "figure_05_power_map": {
+      "width_mm": 180.0,
+      "pixels": [
+        4251,
+        2787
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_font_rows": 2,
+      "pixel_identical_in_clean_replay": true
+    },
+    "figure_s01_floris_checks": {
+      "width_mm": 180.0,
+      "pixels": [
+        4251,
+        2031
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_font_rows": 2,
+      "pixel_identical_in_clean_replay": true
+    },
+    "figure_s02_relative_power": {
+      "width_mm": 180.0,
+      "pixels": [
+        4251,
+        4015
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_font_rows": 2,
+      "pixel_identical_in_clean_replay": true
+    },
+    "figure_s03_development": {
+      "width_mm": 180.0,
+      "pixels": [
+        4251,
+        2551
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_font_rows": 2,
+      "pixel_identical_in_clean_replay": true
+    },
+    "figure_s04_timeseries": {
+      "width_mm": 180.0,
+      "pixels": [
+        4251,
+        2598
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ],
+      "embedded_font_rows": 2,
+      "pixel_identical_in_clean_replay": true
+    }
+  }
+}

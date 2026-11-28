@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "stage": "freeze",
+  "command": [
+    "python",
+    "-m",
+    "src.pipeline",
+    "freeze",
+    "--config",
+    "configs/experiment.yaml",
+    "--run-dir",
+    "outputs/run-001"
+  ],
+  "elapsed_seconds": 5.115,
+  "config_sha256": "d9881ba74e62980f3feadfaf71577e7d1218a9c88ff5a5d96e4b041355c0a9d5",
+  "evidence": {
+    "freeze_sha256": "498e33d19103de4651f57604f132e59a60d426dcfcddecaeb44e87425f8ff94a",
+    "file_count": 80,
+    "test_minutes": 1215,
+    "test_dates": 6,
+    "model_seed_series": 20,
+    "test_prediction_rows": 24300,
+    "awaiting_scoring_approval": true
+  }
+}

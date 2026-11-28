@@ -1,0 +1,110 @@
+{
+  "speed_ms": 8.0,
+  "no_wake_kw": [
+    767.0,
+    767.0
+  ],
+  "reversal": [
+    {
+      "wind_from_deg": 207.34041,
+      "projection_m": 302.93311410226164,
+      "wake_kw": [
+        767.0,
+        203.34254018125182
+      ],
+      "no_wake_kw": [
+        767.0,
+        767.0
+      ],
+      "wake_affected": "SMV5"
+    },
+    {
+      "wind_from_deg": 27.34041000000002,
+      "projection_m": -302.93311410226164,
+      "wake_kw": [
+        203.3425401812517,
+        767.0
+      ],
+      "no_wake_kw": [
+        767.0,
+        767.0
+      ],
+      "wake_affected": "SMV6"
+    }
+  ],
+  "yaw": {
+    "api_positive_rotation": "counterclockwise relative to the inflow, viewed from above",
+    "offset_mapping": "FLORIS yaw = wrap(wind_from - clockwise nacelle position)",
+    "probe_yaw_deg": [
+      -15.0,
+      0.0,
+      15.0
+    ],
+    "probe_offset_m": 41.0,
+    "left_then_right_power_kw": [
+      [
+        376.7915519201714,
+        572.0082801561891
+      ],
+      [
+        448.65856376346136,
+        448.6566874117618
+      ],
+      [
+        572.2313220811784,
+        378.92613220357606
+      ]
+    ],
+    "deficit_asymmetry_kw": [
+      195.21672823601773,
+      -0.0018763516995363716,
+      -193.30518987760234
+    ],
+    "nacelle_example": {
+      "wind_from_deg": 207.34041,
+      "nacelle_clockwise_deg": 217.34041,
+      "floris_yaw_deg": -10.0
+    }
+  },
+  "geometry": {
+    "turbine_order": [
+      "SMV6",
+      "SMV5"
+    ],
+    "coordinates_latitude_longitude_deg": [
+      [
+        49.83477,
+        2.79886
+      ],
+      [
+        49.83719,
+        2.8008
+      ]
+    ],
+    "east_m": 139.1299672019751,
+    "north_m": 269.09352248999096,
+    "separation_m": 302.93311410226175,
+    "wind_from_alignment_deg": 207.3404113794457
+  },
+  "template_sha256": "aa69af6a0cebd705a09aa64afbea5860a7c5e3909f6e34566bbb7d6598c11e8e",
+  "turbine_template_sha256": "63b07e2389a95eb130368bb0997054e51a5fe0f40660f213cea513b69fa5baf5",
+  "turbine_template_url": "https://raw.githubusercontent.com/NatLabRockies/floris/v4.6.6/floris/turbine_library/nrel_5MW.yaml",
+  "curve_adapter": {
+    "power_table_units": "kW",
+    "api_output_units_before_conversion": "W",
+    "added_lower_points": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        3.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "upper_behavior": "The cosine-loss interpolator returns zero power outside the table; no extra 26 m/s point.",
+    "tip_speed_ratio_inherited": 8.0
+  }
+}

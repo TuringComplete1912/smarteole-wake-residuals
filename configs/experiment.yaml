@@ -1,0 +1,80 @@
+dataset:
+  archive: data/raw/SMARTEOLE-WFC-open-dataset.zip
+  bytes: 150226596
+  md5: ffecd4b8cfe3ef3c744a5e0ff4a981c2
+  sha256: c3c309b198c815b14f160b502a5f1d0d6b74a5414852ff737f6f7e13834eed9a
+  paired_rows: 134661
+  first_timestamp: "2020-02-17 16:30:00"
+  last_timestamp: "2020-05-24 23:59:00"
+  reference_turbines: [1, 2, 3, 7]
+  upstream: 6
+  downstream: 5
+sampling:
+  stable_minutes: 11
+  history_minutes: 8
+  wind_speed_range_ms: [4.0, 13.0]
+  wind_direction_range_deg: [195.0, 241.0]
+  alignment_deg: 207.34041
+  absolute_offset_edges_deg: [5.0, 12.0]
+  test_window_band_counts: [290, 355, 579]
+  splits:
+    train:
+      dates: ["2020-02-17", "2020-04-13"]
+      expected: {candidate: 3958, window: 3278, window_dates: 20}
+    validation:
+      dates: ["2020-04-14", "2020-04-28"]
+      expected: {candidate: 461, window: 383, window_dates: 5}
+    test:
+      dates: ["2020-04-29", "2020-05-24"]
+      expected: {candidate: 1477, window: 1224, window_dates: 6}
+physics:
+  floris_version: "4.6.6"
+  template_url: https://raw.githubusercontent.com/NatLabRockies/floris/v4.6.6/examples/inputs/gch.yaml
+  turbine_template_url: https://raw.githubusercontent.com/NatLabRockies/floris/v4.6.6/floris/turbine_library/nrel_5MW.yaml
+  rotor_diameter_m: 82.0
+  hub_height_m: 80.0
+  rated_power_kw: 2050.0
+  air_density_kg_m3: 1.225
+  wind_shear: 0.12
+  wind_veer_deg: 0.0
+  ti: 0.102222
+  yaw_exponent: 1.88
+  rotor_grid_points: 3
+  kb_default: 0.004
+  kb_candidates: [0.002, 0.004, 0.006, 0.008, 0.010, 0.012, 0.016]
+  smoke:
+    wind_speed_ms: 8.0
+    reference_power_kw: 767.0
+    power_tolerance_kw: 1.0
+    yaw_probe_deg: 15.0
+  batch_size: 512
+training:
+  ridge: {alpha: 1.0, fit_intercept: true}
+  gbdt:
+    loss: squared_error
+    learning_rate: 0.05
+    max_iter: 250
+    max_leaf_nodes: 15
+    min_samples_leaf: 20
+    l2_regularization: 1.0
+    early_stopping: false
+    random_state: 42
+  neural:
+    seeds: [17, 42, 2026]
+    learning_rate: 0.001
+    weight_decay: 0.0001
+    batch_size: 256
+    max_epochs: 120
+    patience: 15
+    cpu_threads: 1
+    expected_parameters: {D3: 2017, R3: 2017, H1: 2001, H2: 1985, H3: 1993}
+scoring:
+  heatmap_seed: 42
+  bootstrap_seed: 2026
+  bootstrap_draws: 2000
+  descriptive_quantiles: [0.025, 0.975]
+  leakage_offset_kw: 10.0
+  leakage_bias_tolerance_kw: 1.0e-9
+  direction_bin_width_deg: 2.0
+  wind_speed_bin_width_ms: 1.0
+  minimum_bin_count: 20

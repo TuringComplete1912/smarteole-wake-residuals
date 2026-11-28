@@ -1,0 +1,117 @@
+{
+  "original_freeze": "498e33d19103de4651f57604f132e59a60d426dcfcddecaeb44e87425f8ff94a",
+  "models": [
+    "F",
+    "G0",
+    "G1",
+    "G2",
+    "G3",
+    "U2",
+    "G4",
+    "G5",
+    "G6",
+    "G7"
+  ],
+  "seeds": [
+    17,
+    42,
+    2026
+  ],
+  "splits": {
+    "train": 3131,
+    "validation": 356,
+    "test": 1215
+  },
+  "revised_predictions": 21870,
+  "development_passed": [
+    "G0",
+    "G1",
+    "G2",
+    "G3",
+    "U2",
+    "G4",
+    "G5",
+    "G6",
+    "G7"
+  ],
+  "scope": "Common SMV5 timestamps with contemporaneous upstream SMV6 observations",
+  "comparison": "Positive paired MAE reduction on all original test minutes",
+  "fitting": "Only original training dates. Last three effective training dates used for inner stopping.",
+  "inner_physics": {
+    "kb": 0.002,
+    "ti": {
+      "accepted_training_minutes": 2872,
+      "finite_ti_minutes": 2872,
+      "median": 0.104128440366972,
+      "rounded_to_6_decimals": 0.104128
+    },
+    "kb_search": [
+      {
+        "kb": 0.002,
+        "mae_kw": 177.58298488141423
+      },
+      {
+        "kb": 0.004,
+        "mae_kw": 177.5947388090694
+      },
+      {
+        "kb": 0.006,
+        "mae_kw": 177.61167169410604
+      },
+      {
+        "kb": 0.008,
+        "mae_kw": 177.6334146757416
+      },
+      {
+        "kb": 0.01,
+        "mae_kw": 177.65745829029282
+      },
+      {
+        "kb": 0.012,
+        "mae_kw": 177.68395114224842
+      },
+      {
+        "kb": 0.016,
+        "mae_kw": 177.74527473383165
+      }
+    ]
+  },
+  "test_labels_accessed_during_development": false,
+  "missing_upstream_test_minutes": 3,
+  "files": {
+    "models/upstream_study.py": "ddf47f343a0b5f68c498d283d4c6c790c7fda5f774588e11e114285d76874666",
+    "models/upstream_networks.py": "fe299359d35283b01eecfc80a898ffd9f86edfd60dbb26d84593ff6aa91dcf0b",
+    "models/upstream_v2.py": "6e5ddc03396cb2ffc31fe16634dac2b63c09eb1f615f5e5fbb490e1e993d336f",
+    "models/upstream_evaluation.py": "e3714a5a1e20e1a41e361bc5a54f1eb45d060b89e753670054e54582a1908325",
+    "configs/experiment.yaml": "d9881ba74e62980f3feadfaf71577e7d1218a9c88ff5a5d96e4b041355c0a9d5",
+    "outputs/upstream-v2/test_predictions_locked.csv": "917a011a9340b8c424ade25d488f8e1f2f35870344c3fb9321b49e6605c51d88",
+    "models/G0_upstream_v2.joblib": "9d6b0987f60bca4bfad8227e7dd9dcd0fde40400dc86c70dd38d1e995f25b2c7",
+    "models/G1_upstream_v2.joblib": "010f9636c7b8efbb2c2b60e54d3ecb1bddb2de50e22eb91caaa537ea7a2d2d5f",
+    "models/G2_upstream_v2.joblib": "445a1913d667189116b3b49dc1b4c0bf48653f87921edf189fc466f93d6f2632",
+    "models/G3_upstream_v2.joblib": "b2ac02117890268877dacff6dcceaf36d965e54d0a4fd2281855649da86444b9",
+    "models/U2_upstream_v2.joblib": "25020082255daee863a55b2b6acfe6e0ca5b9e958be04755bf8b0ef3cff18df0",
+    "models/G4_upstream_v2_17.pt": "8215adc217f427f3106adab28fdc0128c9cdc1f62d4490dd63de80b8b8ad4ca7",
+    "models/G4_upstream_v2_42.pt": "76a87141db9303c078db67e976ad04d3dc7494bddee7a023c626459099df6fd4",
+    "models/G4_upstream_v2_2026.pt": "f5326f35b0c36f60c25419a6593a563fe8cf0042b4d8065a7ee09efac5616d5b",
+    "models/G5_upstream_v2_17.pt": "a2744501e70db9c47862b7f82f4c1ec7bcf282442eccabf7dc4933035422bd01",
+    "models/G5_upstream_v2_42.pt": "29cba2e1945fee2ae4cbf9f069d24ac0057d4a7e0e32dc42bb6b36a939f5ee41",
+    "models/G5_upstream_v2_2026.pt": "fff17809e55dfa39352521191a7ebfa92595df28deeebbb695b5cdea8109c60a",
+    "models/G6_upstream_v2_17.pt": "3e074043dac62bd72a00891f8cf161e510f675dadbe3d7dd9d1212f47f0ef6e2",
+    "models/G6_upstream_v2_42.pt": "b327ffc01ba563475316af5351e05abeee05e99b5ed6c962dd8969aec401e809",
+    "models/G6_upstream_v2_2026.pt": "30e2e42149915c5c34ba2b260188d94239ce363ded6c86debac9f35b1241fc4c",
+    "models/G7_upstream_v2_17.pt": "ad589762a7489841c64da918c52e2f8a1d0fc4ece5b38d191705190d765a399c",
+    "models/G7_upstream_v2_42.pt": "e761b32b57320dff3416c4bf47f4e71edf00a37dd80a402e383e78e6d87ab758",
+    "models/G7_upstream_v2_2026.pt": "c7909e31fa717d4f78b42cc516426c8b50569dc10509cfc76bd448c2dd6c4656",
+    "models/upstream_v2_transform.joblib": "caba8ca09861eaa2e5a6796285d48d0802059af59a6e9f8f37aa1a705e9af01b",
+    "outputs/upstream-v2/development/revised_summary.csv": "b4d14b33eea37c91b9da77c6560ab414c74f7143dc9c5438d5ec890a0ca4cced",
+    "outputs/upstream-v2/development/revised_folds.csv": "51b22e7f4c1b23cea9db83c9efcb9dd1a6491bad801307dcade7545a9a78c51b",
+    "outputs/upstream-v2/development/revised_predictions.csv": "418cc8174fb8b0108c4798f38e8c0504ccecf637fb1b8f313ed3ce47f1601eca",
+    "outputs/upstream-v2/development/inner_selected_epochs.csv": "e1dd233a66033d5f119478c70298e3fc52d2a96b9178841af481307ad79a27c6",
+    "outputs/upstream-v2/development/inner_physics.json": "226f2cb526275e26c87ede9203f61e27127778d06e79e4ca2ba27e239a4a5758",
+    "outputs/upstream-v2/development/fold_physics.json": "3c41a36d7dbec3b9ab607cd2c6747cf7c7b36fe6ff53312e149c29e67580d37b",
+    "outputs/upstream-v2/development/C_fit.csv": "fee42cfea9b285bf3dd9d4c2c4f250dc171b1e0371f608d65b0ebd188d8b76b2",
+    "outputs/upstream-v2/development/C_outer.csv": "de41cf18d3d209062b31e7b69f8b9c5fd229787f557c8f64458e7c32baec3b51",
+    "outputs/upstream-v2/final_validation_summary.csv": "fab7f2f98cbbecbcb10f890cd4a20287546d2dcfa7099a248c807f609a107e23",
+    "outputs/upstream-v2/final_training_runs.csv": "ffe66c37d172e034a3445f3afd5333e9c29caec3d0ddc732a86841bcc153f0b7"
+  }
+}

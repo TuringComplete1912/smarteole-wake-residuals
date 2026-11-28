@@ -1,0 +1,27 @@
+{
+  "python": "3.12.16",
+  "interpreter": ".venv/python.exe",
+  "packages": {
+    "floris": "4.6.6",
+    "torch": "2.15.0+cpu",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "matplotlib": "3.11.2",
+    "pytest": "9.2.0",
+    "PyYAML": "6.0.4"
+  },
+  "torch_cpu": true,
+  "pip_check": "No broken requirements found.",
+  "archived_attachments": 4,
+  "dataset": {
+    "bytes": 150226596,
+    "md5": "ffecd4b8cfe3ef3c744a5e0ff4a981c2",
+    "sha256": "c3c309b198c815b14f160b502a5f1d0d6b74a5414852ff737f6f7e13834eed9a",
+    "read_only": true
+  },
+  "lock_sha256": {
+    "conda-win-64.lock": "9af7c1ec5b9388136871276f49c4daf672fca3b458b24b8921fa22d3b16fc512",
+    "requirements-lock.txt": "1bfd0f98db2bbf5c41a6e586282fa818225f23e00f379c0806ecd6bbb972eb5a"
+  }
+}
